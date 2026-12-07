@@ -3,7 +3,6 @@
 
 <p align="center">
   📍 Sarasota, FL &nbsp;|&nbsp;
-  ✉️ <a href="mailto:josh_hoodin@yahoo.com">josh_hoodin@yahoo.com</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/josh-hoodin">LinkedIn</a>
 </p>
 
