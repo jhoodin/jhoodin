@@ -43,9 +43,9 @@ I'm a data scientist specializing in **geospatial sales forecasting, location an
 
 ---
 
-## 🥋 Outside of Work
+## ⌛ Free Time
 
-When I'm away from the keyboard, you'll find me training in **martial arts** and **boxing**. 🥊
+Besides math and coding, I like to **baking** and **boxing**. 🥊
 
 ---
 
@@ -55,8 +55,4 @@ When I'm away from the keyboard, you'll find me training in **martial arts** and
   <a href="https://www.linkedin.com/in/josh-hoodin"><img src="https://img.shields.io/badge/LinkedIn-1f3a5f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/jhoodin"><img src="https://img.shields.io/badge/GitHub-1f3a5f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:josh_hoodin@yahoo.com"><img src="https://img.shields.io/badge/Email-1f3a5f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jhoodin&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4a6fa5&icon_color=4a6fa5&text_color=c9d1d9" alt="GitHub stats" />
 </p>
