@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I'm a data scientist specializing in **geospatial sales forecasting, location analysis, and predictive modeling** for retail and restaurant clients in commercial real estate. I enjoy turning large, messy datasets into transparent models and data products that help clients make confident decisions.
+I'm a data scientist specializing in **geospatial sales forecasting, location analysis, and predictive modeling** for retail and restaurant clients. I enjoy turning large, messy datasets into transparent models and data products that help clients make confident decisions.
 
 ---
 
@@ -45,7 +45,7 @@ I'm a data scientist specializing in **geospatial sales forecasting, location an
 
 ## ⌛ Free Time
 
-Besides math and coding, I like to **baking** and **boxing**. 🥊
+Besides math and coding, I like **baking** and **boxing**. 🥊
 
 ---
 
