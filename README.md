@@ -1,5 +1,5 @@
 <h1 align="center">JOSHUA HOODIN</h1>
-<h3 align="center">```Data Scientist```</h3>
+<h3 align="center">Data Scientist</h3>
 
 <p align="center">
   📍 Sarasota, FL &nbsp;|&nbsp;
