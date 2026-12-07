@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Senior%20Data%20Scientist-JLL-1f3a5f?style=for-the-badge" alt="Senior Data Scientist at JLL" />
+  <img src="https://img.shields.io/badge/Senior%20Data%20Scientist-1f3a5f?style=for-the-badge" alt="Senior Data Scientist" />
   <img src="https://img.shields.io/badge/Geospatial%20Modeling-4a6fa5?style=for-the-badge" alt="Geospatial Modeling" />
-  <img src="https://img.shields.io/badge/Predictive%20Modeling-4a6fa5?style=for-the-badge" alt="Predictive Modeling" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-4a6fa5?style=for-the-badge" alt="Machine Learning" />
 </p>
 
 ---
@@ -36,10 +36,10 @@ I'm a data scientist specializing in **geospatial sales forecasting, location an
 
 ## 🎓 Education
 
-| Degree | School | GPA |
-|:-------|:-------|:----|
-| **M.A. Applied Economics** | Eastern Michigan University, Ypsilanti, MI | 4.0 / 4.0 |
-| **B.A. Finance** | Eastern Michigan University, Ypsilanti, MI | 3.9 / 4.0 |
+| Degree | School |
+|:-------|:-------|
+| **M.A. Applied Economics** | Eastern Michigan University |
+| **B.A. Finance** | Eastern Michigan University |
 
 ---
 
