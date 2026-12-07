@@ -23,12 +23,12 @@ I'm a data scientist specializing in **geospatial sales forecasting, location an
 ## 🛠️ Skills
 
 <p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-1f3a5f?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/Python-1f3a5f?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-1f3a5f?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Databricks-1f3a5f?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
   <img src="https://img.shields.io/badge/Alteryx-1f3a5f?style=for-the-badge&logo=alteryx&logoColor=white" alt="Alteryx" />
   <img src="https://img.shields.io/badge/Tableau-1f3a5f?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-1f3a5f?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
 </p>
 
 ---
