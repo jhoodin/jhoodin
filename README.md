@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Senior%20Data%20Scientist-1f3a5f?style=for-the-badge" alt="Senior Data Scientist" />
+  <img src="https://img.shields.io/badge/Senior%20Data%20Scientist-1f3a5f?style=for-the-badge" alt="Data Scientist" />
   <img src="https://img.shields.io/badge/Geospatial%20Modeling-4a6fa5?style=for-the-badge" alt="Geospatial Modeling" />
   <img src="https://img.shields.io/badge/Machine%20Learning-4a6fa5?style=for-the-badge" alt="Machine Learning" />
 </p>
