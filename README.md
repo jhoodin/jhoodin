@@ -44,7 +44,7 @@ I'm a data scientist specializing in **geospatial sales forecasting, location an
 
 ## ⌛ Free Time
 
-Besides machine learning, I like **baking** and **boxing**. 🥊
+Besides machine learning, I like **baking** and **boxing**.
 
 ---
 
